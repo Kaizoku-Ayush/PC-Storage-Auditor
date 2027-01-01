@@ -1,0 +1,3 @@
+# The safety check covers the exact source bytes, so Git must not rewrite line endings
+* text=auto eol=lf
+*.cmd text eol=crlf
